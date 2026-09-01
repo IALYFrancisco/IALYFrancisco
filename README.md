@@ -28,9 +28,3 @@ Hi 👋, I'm **IALY Francisco Raymond**, a passionate **Fullstack Web Developer*
 - 💼 [LinkedIn](YOUR_LINKEDIN_LINK)
 - 📧 [Email](mailto:YOUR_EMAIL)
 - 👤 [Facebook](YOUR_FACEBOOK_LINK)
-
----
-
-### 🔎 Keywords
-
-**Fullstack Web Developer · Fullstack Development · Web Development · Frontend Development · Backend Development · JavaScript · React.js · Next.js · Node.js · Express.js · MongoDB · Mongoose · REST API · Web Applications · Responsive Web Design · Digital Solutions**
