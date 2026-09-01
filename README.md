@@ -4,7 +4,7 @@ Hi 👋, I'm **IALY Francisco Raymond**, a passionate **Fullstack Web Developer*
 
 ## 🚀 My Projects
 
-- 🎓 **[LUMINI School](YOUR_LUMINI_SCHOOL_LINK)** — A digital project focused on education and learning solutions.
+- 🎓 **[LUMINI School](https://luminischool.onrender.com)** — A digital project focused on education and learning solutions.
 - 🎵 **[Me-Hira](YOUR_ME_HIRA_LINK)** — A digital platform dedicated to the preservation and digital conservation of musical works.
 
 ## 🛠️ Technologies & Tools
