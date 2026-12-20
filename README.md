@@ -25,6 +25,6 @@ Hi 👋, I'm **IALY Francisco Raymond**, a passionate **Fullstack Web Developer*
 
 ## 📫 Connect with me
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/francisco-raymond-ialy-41ab21300)
+- 💼 [LinkedIn](https://www.linkedin.com/in/francisco-raymond-ialy)
 - 📧 [Email](mailto:ialyfrancisco7@gmail.com)
 - 👤 [Facebook](https://www.facebook.com/ialy.francisco.raymond)
